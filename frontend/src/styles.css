@@ -2,3 +2,31 @@
 @media(max-width:1100px){.stats{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.main{padding:25px}.app{grid-template-columns:218px 1fr}}
 @media(max-width:700px){.app{display:block}.sidebar{position:sticky;top:0;height:auto;z-index:5;display:block;padding:12px 16px}.sidebar .profile,.sidebar .tag{display:none}.sidebar .brand{font-size:1.2rem}.sidebar .logo{width:33px;height:33px;font-size:24px}.nav{display:flex;flex-direction:row;overflow-x:auto;margin-top:12px;padding-bottom:4px;gap:4px}.nav button{flex-shrink:0;white-space:nowrap;padding:8px 10px;font-size:13px}.nav svg{width:16px;height:16px}.main{padding:18px 14px 45px}.top{margin-bottom:16px}.hero{padding:20px}.hero .illustration{font-size:3.5rem}.stat,.panel{padding:15px}.stats{gap:9px}.number{font-size:1.7rem}.stat .stat-icon{margin-bottom:8px}.date{font-size:12px}.primary,.secondary,.ghost{padding:10px 13px}.gridcards{grid-template-columns:1fr}.wrapped{padding:18px}.chart{gap:4px}.barwrap small{font-size:10px}.hero h1{font-size:1.85rem}}
 .authlayout{max-width:1220px;display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:44px;margin:12vh auto}.authlayout .welcomecontent{margin:0;text-align:left}.authlayout .welcomecontent h1{font-size:clamp(2.5rem,5vw,5rem)}.authpanel{padding:30px;display:grid;gap:18px}.authpanel .ghost{width:100%}@media(max-width:800px){.authlayout{grid-template-columns:1fr;gap:24px;margin:40px auto}.authlayout .welcomecontent{text-align:center}.welcome{padding:20px}.authpanel{padding:20px}}
+.coach-banner{display:flex;align-items:flex-start;gap:12px;background:#f2ebfa;border:1px solid #e2d4f1;color:#5f437d;border-radius:14px;padding:14px 16px;font-size:.92rem;line-height:1.5;margin-bottom:20px}
+.coach-banner .status-dot{width:10px;height:10px;border-radius:50%;margin-top:6px;flex-shrink:0;background:#a88ac8}
+.coach-banner.is-ready .status-dot{background:#5f9a69;box-shadow:0 0 0 4px #dceee0}
+.coach-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.coach-card{display:flex;flex-direction:column;margin-bottom:0}
+.coach-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.coach-head h2{line-height:1.2;word-break:break-word}
+.pill-ai{display:inline-flex;align-items:center;gap:5px;background:#e6dbf7;color:#5b388c;border:1px solid #cbb5e9;font-weight:650}
+.pill-template{display:inline-flex;align-items:center;gap:5px;background:#f3eff4;color:#6e6378;border:1px solid #e5dde8}
+.saved-meta{align-self:center;font-size:.78rem;color:#7c7087}
+.coach-tasks{margin:4px 0 14px;flex:1}
+.coach-tasks .day-label{min-width:44px;font-weight:600;color:#7a6396;flex-shrink:0}
+.coach-controls{display:grid;grid-template-columns:1.25fr .85fr;gap:10px;padding:12px;background:#f8f5fc;border:1px solid #eae1f3;border-radius:12px;margin-bottom:12px}
+.mini-field{display:grid;gap:5px;font-size:.78rem;font-weight:600;color:#6d5885}
+.mini-field select,.mini-field input{width:100%;background:#fff;border:1px solid #dcd1e8;border-radius:9px;padding:9px 10px;color:#3a2f46;min-height:40px}
+.coach-actions{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.coach-btn{width:100%;min-height:44px}
+.coach-hint{text-align:center;font-size:.8rem}
+.card-success{display:flex;align-items:center;gap:7px;background:#eaf4ec;border:1px solid #c9e1cd;color:#2f6339;border-radius:10px;padding:10px 12px;font-size:.86rem;margin-bottom:12px}
+.card-error{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#ffeff1;border:1px solid #f4cfd4;color:#8e2a35;border-radius:10px;padding:10px 12px;font-size:.86rem;margin-bottom:12px}
+.card-error-text{display:flex;align-items:flex-start;gap:8px;flex:1;min-width:180px;line-height:1.45}
+.card-error-text svg{flex-shrink:0;margin-top:2px}
+.retry-btn{padding:7px 12px;font-size:.82rem;border-color:#e5b9bf;color:#8e2a35;background:#fff}
+.checkbox-row{display:flex!important;align-items:flex-start;gap:10px;font-weight:500!important;line-height:1.45}
+.checkbox-row input{width:auto!important;margin-top:3px;flex-shrink:0}
+@keyframes pm-spin{to{transform:rotate(360deg)}}
+.spin{animation:pm-spin .9s linear infinite}
+@media(max-width:700px){.coach-controls{grid-template-columns:1fr}.coach-head{flex-direction:column;align-items:flex-start}.coach-card .task{align-items:flex-start;gap:8px;font-size:.93rem}.retry-btn{width:100%}.coach-banner{font-size:.88rem;padding:12px 13px}}
